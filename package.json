@@ -8,9 +8,6 @@
   "description": "Shared SpeleoDB map domain algorithms",
   "type": "module",
   "license": "AGPL-3.0-only",
-  "engines": {
-    "bun": "1.4.2"
-  },
   "files": [
     "src",
     "assets",
@@ -59,7 +56,6 @@
     "polylabel": "2.1.0",
     "@types/geojson": "7946.0.16"
   },
-  "packageManager": "bun@1.4.2",
   "trustedDependencies": [
     "esbuild"
   ],
